@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "title": "快速重启 / 快速刷新",
+    "description": "在侧边栏提供两个常驻按钮：快速刷新只重载当前页面；快速重启平滑重启 DSH 服务，就绪后自动刷新页面。适合更新插件或服务端代码后不必手动重启应用。",
+    "detail": "docs/DETAIL.md"
+  },
+  "quickControls": {
+    "restart": "快速重启",
+    "refresh": "快速刷新",
+    "restarting": "重启中…",
+    "refreshing": "刷新中…",
+    "restartTitle": "平滑重启 DSH 服务，就绪后自动刷新页面",
+    "refreshTitle": "只重新加载当前页面，不重启服务",
+    "restartDone": "已重启，正在刷新…",
+    "restartFailed": "重启失败，请查看日志",
+    "refreshDone": "已刷新"
+  }
+}
