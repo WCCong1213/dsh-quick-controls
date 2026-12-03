@@ -1,0 +1,5 @@
+# dsh-quick-controls bundle patch: one Host row that owns the restart route,
+# plus the browser half registered through the dsh.client manifest entry.
+- insert:
+    - id: quick-controls
+      name: '@local/dsh-quick-controls'
