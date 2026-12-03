@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Quick restart / quick refresh",
+    "description": "Two persistent buttons in the sidebar: Quick refresh reloads only the current page; Quick restart smoothly restarts the DSH service and refreshes the page once it is ready. Ideal after updating plugins or server code."
+  },
+  "quickControls": {
+    "restart": "Restart",
+    "refresh": "Refresh",
+    "restarting": "Restarting…",
+    "refreshing": "Refreshing…",
+    "restartTitle": "Smoothly restart the DSH service, then refresh when ready",
+    "refreshTitle": "Reload only the current page, without restarting the service",
+    "restartDone": "Restarted — refreshing…",
+    "restartFailed": "Restart failed — see the log",
+    "refreshDone": "Refreshed"
+  }
+}
